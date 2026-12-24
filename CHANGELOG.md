@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.1 - 2026-12-24
+
+- Improved package documentation and release metadata.
+- Added the package banner and expanded project badges.
+
 ## 1.0.0 - 2026-12-23
 
 - Initial release.

@@ -1,26 +1,47 @@
 {
-    "name": "eii/filament-pdf-viewer",
-    "description": "A reusable PDF viewer for Laravel and Filament applications.",
-    "type": "library",
-    "license": "MIT",
-    "require": {
-        "php": "^8.2",
-        "illuminate/support": "^11.0|^12.0|^13.0",
-        "filament/forms": "^5.0",
-        "filament/infolists": "^5.0"
-    },
-    "autoload": {
-        "psr-4": {
-            "Eii\\FilamentPdfViewer\\": "src/"
-        }
-    },
-    "extra": {
-        "laravel": {
-            "providers": [
-                "Eii\\FilamentPdfViewer\\PdfViewerServiceProvider"
-            ]
-        }
-    },
-    "minimum-stability": "stable",
-    "prefer-stable": true
+  "$schema": "https://getcomposer.org/schema.json",
+  "name": "eii/filament-pdf-viewer",
+  "description": "A reusable PDF viewer for Laravel and Filament applications.",
+  "type": "library",
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "Amit Haldar",
+      "email": "info@eiitechsolutions.com",
+      "homepage": "https://github.com/amit-eiitech",
+      "role": "Developer"
+    }
+  ],
+  "keywords": [
+    "laravel",
+    "filament",
+    "filament-plugin",
+    "filamentphp",
+    "pdf",
+    "pdf-viewer",
+    "document-viewer",
+    "pdf-preview",
+    "blade-component",
+    "laravel-package"
+  ],
+  "require": {
+    "php": "^8.2",
+    "illuminate/support": "^11.0|^12.0|^13.0",
+    "filament/forms": "^5.0",
+    "filament/infolists": "^5.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "Eii\\FilamentPdfViewer\\": "src/"
+    }
+  },
+  "extra": {
+    "laravel": {
+      "providers": [
+        "Eii\\FilamentPdfViewer\\PdfViewerServiceProvider"
+      ]
+    }
+  },
+  "minimum-stability": "stable",
+  "prefer-stable": true
 }

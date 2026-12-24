@@ -1,5 +1,13 @@
 # Filament PDF Viewer
 
+![Filament PDF Viewer](docs/images/eii-filament-pdf-viewer-banner.png)
+
+[![Latest Version](https://img.shields.io/packagist/v/eii/filament-pdf-viewer.svg?style=flat-square)](https://packagist.org/packages/eii/filament-pdf-viewer)
+[![Total Downloads](https://img.shields.io/packagist/dt/eii/filament-pdf-viewer.svg?style=flat-square)](https://packagist.org/packages/eii/filament-pdf-viewer)
+[![PHP Version](https://img.shields.io/packagist/php-v/eii/filament-pdf-viewer.svg?style=flat-square)](https://packagist.org/packages/eii/filament-pdf-viewer)
+[![License](https://img.shields.io/packagist/l/eii/filament-pdf-viewer.svg?style=flat-square)](https://github.com/amit-eiitech/filament-pdf-viewer/blob/main/LICENSE)
+![Filament 5](https://img.shields.io/badge/Filament-5.x-EBB304?style=flat-square)
+
 A lightweight, reusable PDF viewer package for Laravel and Filament v5 applications. Provides a Form field, an Infolist entry, and a standalone Blade component.
 
 ## Requirements
@@ -102,6 +110,20 @@ Or pass a direct URL:
 | `useTemporaryUrl(bool\|Closure $condition = true)` / `temporary-url` | `false` | Generate a temporary signed URL (for S3/private disks). |
 | `temporaryUrlLifetime(int\|Closure $minutes)` / `temporary-url-lifetime` | `10` | Expiration time in minutes for temporary URLs. |
 
+## Security
+
+Please review [`SECURITY.md`](SECURITY.md) for vulnerability reporting.
+
 ## License
 
-MIT
+This package is open-sourced software licensed under the [MIT License](LICENSE).
+
+---
+
+<img src="https://github.com/amit-eiitech.png" alt="Alt text" width="56">
+
+**Developed and maintained by [Amit Haldar](https://github.com/amit-eiitech)**
+
+From [Eii Tech Solutions](https://eiitechsolutions.com)
+
+If you find this package useful, consider giving it a ⭐ on [GitHub](https://github.com/amit-eiitech/filament-pdf-viewer)!
